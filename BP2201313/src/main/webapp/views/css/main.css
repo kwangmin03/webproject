@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+/* 메인 이미지 영역 */
+.main-image-box {
+    width: 100%;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.main-image {
+    width: 600px;
+    max-width: 85%;
+    border-radius: 10px;
+}
+
+/* 상품 목록 버튼 */
+.view-products {
+    text-align: center;
+    margin: 20px 0 60px;
+}
+
+.view-products a {
+    color: #5275ff;
+    font-size: 20px;
+    text-decoration: none;
+}

@@ -1,0 +1,87 @@
+/* 공통 배경 */
+body {
+    background: #f5f6fa;
+    margin: 0;
+    padding: 0;
+    font-family: 'Pretendard', sans-serif;
+}
+
+/* 상단 YJ Store 바 */
+.top-header {
+    width: 100%;
+    background: #4e6bff;
+    padding: 18px 0;
+    text-align: center;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* 중앙 박스 공통 레이아웃 */
+.form-container, .mypage-container {
+    width: 420px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+}
+
+/* 제목 */
+.form-title, .mypage-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #222;
+}
+
+/* 입력 필드 */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* 버튼 공통 */
+.btn-primary {
+    width: 100%;
+    display: block;
+    text-align: center;
+    padding: 13px 0;
+    font-size: 17px;
+    color: white;
+    background: #4e6bff;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background: #3954df;
+}
+
+/* 마이페이지 정보 */
+.mypage-info p {
+    font-size: 17px;
+    margin: 12px 0;
+    color: #333;
+}
+
+.mypage-info strong {
+    color: #111;
+}
